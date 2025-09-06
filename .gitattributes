@@ -1,0 +1,38 @@
+# Enforce LF line endings for most text files
+* text=auto eol=lf
+
+# Kotlin and Java code
+*.kt text eol=lf
+*.java text eol=lf
+
+# Gradle build scripts
+*.gradle text eol=lf
+*.gradle.kts text eol=lf
+
+# XML resources and manifests
+*.xml text eol=lf
+
+# JSON / YAML / Properties
+*.json text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.properties text eol=lf
+*.toml text eol=lf
+
+# Shell scripts should stay LF
+*.sh text eol=lf
+
+# Windows batch files should stay CRLF
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# Keep images and binaries untouched
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.jar binary
+*.keystore binary
+*.so binary
+*.dll binary
