@@ -1,3 +1,4 @@
+# Android Studio default ignores
 *.iml
 .gradle
 /local.properties
@@ -13,3 +14,28 @@
 .externalNativeBuild
 .cxx
 local.properties
+
+# Extra useful ignores
+# macOS & Windows system files
+Thumbs.db
+ehthumbs.db
+Icon?
+
+# Keystore files (never commit your app signing keys)
+*.jks
+*.keystore
+
+# Firebase/Crashlytics
+crashlytics-build.properties
+fabric.properties
+
+# Fastlane (if used for deployment)
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots
+fastlane/test_output
+
+# JetBrains extra IDE files
+.idea/
+*.iws
+*.ipr
